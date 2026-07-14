@@ -1,0 +1,7 @@
+name: pulumi-aws-java
+runtime:
+  name: java
+  options:
+    # Points Pulumi at the shaded (fat) jar built by maven-shade-plugin
+    binary: target/pulumi-aws-java.jar
+description: Playground project - EC2, S3 and friends on AWS, in Java

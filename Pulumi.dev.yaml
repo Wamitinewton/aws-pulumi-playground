@@ -1,0 +1,4 @@
+config:
+  aws:region: us-east-1
+  pulumi-aws-java:instanceType: t3.micro
+  pulumi-aws-java:bucketNamePrefix: my-playground-bucket
