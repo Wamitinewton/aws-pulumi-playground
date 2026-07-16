@@ -11,7 +11,7 @@ public class App {
         Pulumi.run(App::stack);
     }
 
-    private static void stack(Context ctx) {
+  static void stack(Context ctx) {
         // --- S3 ---
         BucketV2 bucket = StorageResources.createPlaygroundBucket(ctx);
 

@@ -25,6 +25,7 @@
                 <transformer>
                   <mainClass>com.example.infra.App</mainClass>
                 </transformer>
+                <transformer />
               </transformers>
             </configuration>
           </execution>

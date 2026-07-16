@@ -23,8 +23,7 @@ final class ComputeResources {
         Config config = ctx.config();
         String instanceType = config.get("instanceType").orElse("t3.micro");
 
-        // Look up the latest Amazon Linux 2023 AMI instead of hardcoding an AMI id,
-        // which would silently go stale or break in another region.
+        // Look up the latest Amazon Linux 2023 AMI
         var latestAmazonLinux = Ec2Functions.getAmi(GetAmiArgs.builder()
                 .mostRecent(true)
                 .owners(List.of("amazon"))
